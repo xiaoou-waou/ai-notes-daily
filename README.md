@@ -11,10 +11,11 @@
 ## 📚 目录
 
 <!-- NOTES_INDEX_START -->
-> 共 **93** 篇 · 覆盖 2026-09-02 → 2026-12-27 · 最新在最上
+> 共 **94** 篇 · 覆盖 2026-09-02 → 2026-12-28 · 最新在最上
 
 | 日期 | 标题 | 标签 |
 | :--- | :--- | :--- |
+| `2026-12-28` | [不重训，也能造新模型：能力正在被"装配"出来](notes/2026-12-28-capability-assembly-without-retraining.md) | `#模型合并` `#端侧量化` `#Agent工程` |
 | `2026-12-27` | [给 Agent 修路：摩擦从提示词下沉到操作系统与代码源头](notes/2026-12-27-agent-infrastructure-moves-down-stack.md) | `#Agent工程` `#Harness` `#开源` `#成本工程` `#国产大模型` |
 | `2026-12-25` | [AI 开始把“可控”做进生成过程](notes/2026-12-25-controllable-generation.md) | `#Agent` `#模型选型` `#开源` `#工程实践` `#国产大模型` |
 | `2026-12-24` | [Agent 真正缺的不是能力，是执行边界](notes/2026-12-24-agent-execution-boundaries.md) | `#Agent` `#安全` `#工程实践` `#开源` `#模型选型` |
